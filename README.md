@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 Notes Management System
 
 A simple and responsive web-based Notes Management System that allows users to create, view, edit, delete, and search text-based notes.
@@ -154,3 +155,7 @@ Developed as a full-stack web application project using Vue.js, Node.js, Express
 License
 
 This project is created for educational and learning purposes.
+=======
+# Simple-File-Management-System
+A full-stack Notes Management System using Vue.js, Node.js, Express and SQLite.
+>>>>>>> eedf7935f4bca75f8fe3e5c2cc43ec8969b6ea2c
